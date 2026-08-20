@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.VoiceAssistant" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">#6200EE</item>
+        <item name="colorSecondary">#03DAC6</item>
+        <item name="android:statusBarColor">?attr/colorPrimary</item>
+    </style>
+
+    <style name="Theme.VoiceAssistant.FullScreen" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">#26000000</item>
+        <item name="android:windowIsTranslucent">true</item>
+    </style>
+</resources>

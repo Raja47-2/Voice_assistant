@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Voice Assistant</string>
+
+    <!-- Main screen -->
+    <string name="main_logo_description">Voice Assistant Logo</string>
+    <string name="main_title">Jarvis AI Assistant</string>
+    <string name="main_description">Local and cloud AI voice assistant ready for background activation.</string>
+    <string name="main_service_controls">Service Controls</string>
+    <string name="main_start_wake_service">Start Wake Word Listener</string>
+    <string name="main_stop_wake_service">Stop Wake Word Listener</string>
+    <string name="main_open_assistant">Open Assistant UI</string>
+    <string name="main_open_settings">Open Jarvis Settings</string>
+    <string name="main_device_assistant">Configure Device Default Assistant</string>
+    <string name="main_permissions_required">Permissions are required for Jarvis to function properly.</string>
+    <string name="main_wake_service_started">Wake word listener active.</string>
+    <string name="main_wake_service_stopped">Wake word listener stopped.</string>
+    <string name="main_wake_service_failed">Failed to start service: %1$s</string>
+
+    <!-- Assistant overlay -->
+    <string name="assistant_status_listening">Listening...</string>
+    <string name="assistant_status_initializing">Initializing...</string>
+    <string name="assistant_status_speaking">Speaking...</string>
+    <string name="assistant_status_processing">Processing...</string>
+    <string name="assistant_status_thinking">Thinking...</string>
+    <string name="assistant_error_recognition_unavailable">Voice Recognition Unavailable</string>
+    <string name="assistant_error_record_permission">Record Audio Permission Missing</string>
+    <string name="assistant_error_language_not_supported">Language not supported by the speech recognizer.</string>
+    <string name="assistant_error_recognition_start">Recognition start failed: %1$s</string>
+    <string name="assistant_error_recognition">Recognition Error: %1$d</string>
+    <string name="assistant_error_no_speech">No speech detected. Close and reopen the assistant to try again.</string>
+    <string name="assistant_error_repeated">Recognition keeps failing. Close and reopen the assistant to try again.</string>
+    <string name="assistant_cancel">Cancel</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Jarvis Settings</string>
+    <string name="settings_section_general">General</string>
+    <string name="settings_wake_word">Wake Word</string>
+    <string name="settings_wake_word_summary">Active word: %1$s</string>
+    <string name="settings_change">Change</string>
+    <string name="settings_voice_feedback">Voice Feedback</string>
+    <string name="settings_voice_feedback_summary">Read assistant replies out loud</string>
+    <string name="settings_assistant_name">Assistant Name</string>
+    <string name="settings_assistant_name_summary">Name: %1$s</string>
+    <string name="dialog_assistant_name_title">Change Assistant Name</string>
+    <string name="dialog_assistant_name_hint">Assistant name (e.g. Jarvis)</string>
+    <string name="settings_assistant_name_changed">Assistant name changed to: %1$s</string>
+    <string name="settings_assistant_name_empty">Assistant name cannot be empty.</string>
+    <string name="settings_start_on_boot">Start on Boot</string>
+    <string name="settings_start_on_boot_summary">Auto launch background listener on startup</string>
+    <string name="settings_auto_call">Auto Call Dialer</string>
+    <string name="settings_auto_call_summary">Directly dial numbers without preview</string>
+    <string name="settings_app_theme">App Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_section_ai">Conversational AI &amp; Mode</string>
+    <string name="settings_ai_mode">Interaction Mode</string>
+    <string name="settings_ai_mode_offline">Offline</string>
+    <string name="settings_ai_mode_online">Online</string>
+    <string name="settings_ai_mode_auto">Auto</string>
+    <string name="settings_ai_provider">AI Provider</string>
+    <string name="settings_ai_provider_gemini">Gemini</string>
+    <string name="settings_ai_provider_openai">OpenAI</string>
+    <string name="settings_api_base_url_hint">API Base URL</string>
+    <string name="settings_api_key_hint">API Key</string>
+    <string name="settings_model_hint">Model Name</string>
+    <string name="settings_save_api">Save API Configurations</string>
+    <string name="settings_api_saved">AI API configurations saved.</string>
+    <string name="settings_api_url_empty">API Base URL cannot be empty.</string>
+    <string name="settings_section_system">System Integrations</string>
+    <string name="settings_set_default_assistant">Set as Default Device Assistant</string>
+    <string name="settings_disable_battery">Disable Battery Optimization</string>
+    <string name="settings_grant_overlay">Grant Overlay Window Permission</string>
+    <string name="settings_battery_error">Enable ignore battery optimization in settings.</string>
+    <string name="settings_overlay_granted">Overlay permission already granted.</string>
+    <string name="settings_wake_word_changed">Wake word changed to: %1$s</string>
+    <string name="settings_wake_word_empty">Wake word cannot be empty.</string>
+
+    <!-- AI conversation -->
+    <string name="ai_api_key_not_configured">Internet is available, but the AI API key is not configured in settings.</string>
+    <string name="ai_error_message">Sorry, I encountered an error communicating with the AI service: %1$s</string>
+    <string name="ai_empty_response">I received an empty response from the AI provider.</string>
+    <string name="name_changed">Okay, you can call me %1$s from now on.</string>
+    <string name="name_empty">I didn\'t catch a name. Please say it again.</string>
+
+    <!-- Wake word dialog -->
+    <string name="dialog_wake_word_title">Change Wake Word</string>
+    <string name="dialog_wake_word_hint">Wake word (e.g. jarvis)</string>
+    <string name="dialog_save">Save</string>
+    <string name="dialog_cancel">Cancel</string>
+
+    <!-- Contact options -->
+    <string name="contact_call_option">Call Option</string>
+
+    <!-- Session layout -->
+    <string name="session_active">Voice interaction session active</string>
+    <string name="session_open_assistant">Open Lock-Screen Assistant</string>
+
+    <!-- Wake word service notifications -->
+    <string name="wake_word_service_channel_name">Jarvis Background Listener</string>
+    <string name="wake_word_service_channel_desc">Keeps voice assistant background microphone access active</string>
+    <string name="wake_word_alert_channel_name">Jarvis Assistant Alerts</string>
+    <string name="wake_word_alert_channel_desc">Full screen overlay notification when assistant is invoked</string>
+    <string name="wake_word_notification_title">Jarvis Assistant Running</string>
+    <string name="wake_word_listening_text">Listening for \"%1$s\"</string>
+    <string name="wake_word_detected_text">Wake word detected!</string>
+    <string name="wake_word_alert_title">Jarvis Wake Word</string>
+    <string name="wake_word_alert_text">Assistant activated! Tap to speak.</string>
+</resources>

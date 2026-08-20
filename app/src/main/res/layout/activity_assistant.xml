@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#26000000">
+
+    <!-- Bottom Capsule with Glassmorphism Styling -->
+    <LinearLayout
+        android:id="@+id/bottomSheetContainer"
+        android:layout_width="340dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="32dp"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center_horizontal"
+        android:background="@drawable/bottom_sheet_background"
+        android:elevation="16dp">
+
+        <!-- Siri Waveform animation (Live microphone dynamic sine waves + glow) -->
+        <com.example.voiceassistant.ui.SiriWaveformView
+            android:id="@+id/siriWaveformView"
+            android:layout_width="160dp"
+            android:layout_height="100dp"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Status indicator (Listening, Speaking, etc.) -->
+        <TextView
+            android:id="@+id/assistantStatusText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/assistant_status_listening"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Transcript of spoken input/output -->
+        <TextView
+            android:id="@+id/assistantResultText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#E0E0E0"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"
+            android:maxLines="3"
+            android:ellipsize="end" />
+
+        <!-- Contact ambiguous search options container -->
+        <LinearLayout
+            android:id="@+id/contactOptionsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Stop/Dismiss button -->
+        <Button
+            android:id="@+id/assistantStopButton"
+            style="@style/Widget.Material3.Button.ElevatedButton"
+            android:layout_width="120dp"
+            android:layout_height="wrap_content"
+            android:text="@string/assistant_cancel"
+            app:elevation="2dp" />
+
+    </LinearLayout>
+</RelativeLayout>
